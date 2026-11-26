@@ -1,0 +1,14 @@
+# Goal - Richiesta di esecuzione test dall'Agent
+string test_type    # "minicog", "must", "mobilita"
+string user_id      # ID utente (default: "current_user")
+---
+# Result - Risultati finali quando test completato
+bool success
+string test_type
+string results_json  # JSON con punteggi, stato, dettagli
+string timestamp
+---
+# Feedback - Aggiornamenti durante l'esecuzione (opzionale)
+string current_phase        # "parte1", "parte2", "completed", ecc
+int32 progress_percentage   # 0-100
+string status_message       # Messaggio human-readable

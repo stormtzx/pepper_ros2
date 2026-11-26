@@ -1,0 +1,15 @@
+# Goal (vuoto)
+---
+# Result (stesso del tuo service)
+bool success
+string nome
+string cognome
+string altezza
+string peso
+string intolleranze
+string patologie
+string timestamp
+---
+# Feedback (opzionale, minimo)
+string status_message
+float32 progress_percentage
