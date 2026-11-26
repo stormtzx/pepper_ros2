@@ -15,6 +15,20 @@ Rather than relying on a monolithic AI application, the architecture is built ar
 
 The two layers communicate through explicitly defined ROS 2 interfaces, ensuring modularity, loose coupling and independent evolution.
 
+
+### Origins and Evolution
+
+This package originates from the original `qi_unipa` project developed at the University of Palermo (UniPa).
+
+The original implementation served as a conceptual and functional starting point for the development of `qi_unipa_2`. However, the package has undergone an extensive refactoring and architectural redesign, involving substantial changes to its internal organization, software structure, interfaces, and implementation.
+
+As a result, `qi_unipa_2` should be considered a substantially re-engineered implementation rather than a direct continuation or simple modification of the original codebase.
+
+The original project is acknowledged here as the starting point of this development:
+
+- **Original project:** [qi_unipa – University of Palermo](https://github.com/ale-gia/MHARA_Unipa)
+
+
 ## System Architecture
 
 ### 1. Low-Level Execution Layer – `qi_unipa_2`
@@ -175,6 +189,20 @@ Anziché affidarsi a un'unica applicazione AI monolitica, l'architettura si basa
 - **Livello deliberativo (High Level):** implementa un'architettura di intelligenza artificiale basata su agenti, che utilizza Large Language Models (LLM), modelli AI specializzati e una base di conoscenza strutturata per ragionare, pianificare e coordinare le azioni robotiche durante l'esecuzione.
 
 I due livelli comunicano attraverso interfacce ROS 2 esplicitamente definite, garantendo modularità, basso accoppiamento e possibilità di evoluzione indipendente.
+
+
+### Origini ed evoluzione
+
+Questo pacchetto trae origine dal progetto iniziale `qi_unipa`, sviluppato presso l'Università degli Studi di Palermo (UniPa).
+
+L'implementazione originale ha costituito il punto di partenza concettuale e funzionale per lo sviluppo di `qi_unipa_2`. Tuttavia, il pacchetto è stato oggetto di un profondo lavoro di refactoring e di una riprogettazione architetturale, che ha comportato modifiche sostanziali all'organizzazione interna, alla struttura del software, alle interfacce e all'implementazione.
+
+Di conseguenza, `qi_unipa_2` va considerato come un'implementazione sostanzialmente riprogettata, piuttosto che come una diretta continuazione o una semplice modifica della base di codice originale.
+
+Il progetto originale viene qui riconosciuto come punto di partenza di questo sviluppo:
+
+- **Progetto originale:** [qi_unipa – Università degli Studi di Palermo](https://github.com/ale-gia/MHARA_Unipa)
+
 
 ## Architettura del sistema
 
